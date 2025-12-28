@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/flux_test.dir/tests/main.cpp.o -o flux_test  libflux_core.a 

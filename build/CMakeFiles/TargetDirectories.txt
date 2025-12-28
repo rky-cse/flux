@@ -1,0 +1,4 @@
+/mnt/e/cppProject/flux/build/CMakeFiles/flux_core.dir
+/mnt/e/cppProject/flux/build/CMakeFiles/flux_test.dir
+/mnt/e/cppProject/flux/build/CMakeFiles/edit_cache.dir
+/mnt/e/cppProject/flux/build/CMakeFiles/rebuild_cache.dir
